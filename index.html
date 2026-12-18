@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ghofrane Ben Souissi · AI, ML & Scientific Computing</title>
+<meta name="description" content="Portfolio of Ghofrane Ben Souissi: computer science, SENSEBRIDGE, and certificates for the CERN Summer Student Programme." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Outfit:wght@380;500;600&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#0c1214;--alt:#121a1c;--surface:#182224;--fg:#e8efe9;--muted:#8b9a90;--primary:#c4a36a;--pfg:#1a140c;--border:#2a3836}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:Outfit,system-ui,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:72rem;margin:0 auto;padding:0 1rem}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.bar{height:4rem;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Fraunces,Georgia,serif;font-size:1.15rem}
+nav.desk{display:none;gap:1.25rem}nav.desk a{color:var(--muted);font-size:.9rem}
+.menu{width:2.75rem;height:2.75rem;border:1px solid var(--border);border-radius:.6rem}
+nav.mob{display:none;border-top:1px solid var(--border);padding:.5rem 0 1rem}nav.mob a{display:block;padding:.7rem 0}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,8vw,4.4rem);line-height:.95;margin:.6rem 0}
+h2{font-size:2rem;margin:0}
+.kicker{color:var(--primary);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:600}
+.muted{color:var(--muted)}section{padding:4rem 0}section.alt{background:var(--alt);border-top:1px solid var(--border)}
+.hero p.lead{font-size:1.15rem;max-width:40rem}
+.row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;height:3rem;padding:0 1.1rem;border-radius:.6rem;font-weight:600}
+.btn.gold{background:var(--primary);color:var(--pfg)}.btn.line{border:1px solid var(--border)}
+.grid2{display:grid;gap:1rem}.grid3{display:grid;gap:1rem}
+.card{border:1px solid var(--border);background:var(--surface);border-radius:.75rem;padding:1.15rem}
+.card h3{margin:.1rem 0;font-size:1.15rem}.meta{color:var(--primary);font-size:.9rem}
+.split{display:grid;gap:1.5rem}
+.facts{border:1px solid var(--border);background:var(--surface);border-radius:.75rem;padding:1.15rem}
+.facts dt{color:var(--muted);font-size:.85rem;margin-top:.8rem}.facts dt:first-child{margin-top:0}
+.edu{border-left:2px solid var(--primary);padding-left:1rem;margin-top:1.25rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0}
+.filters button{height:2.4rem;padding:0 1rem;border-radius:999px;border:1px solid var(--border);color:var(--muted)}
+.filters button.on{background:var(--primary);color:var(--pfg);border-color:var(--primary)}
+.certs{display:grid;gap:1rem}
+.cert{text-align:left;border:1px solid var(--border);background:var(--surface);border-radius:.75rem;overflow:hidden;padding:0;width:100%}
+.cert img{aspect-ratio:16/10;object-fit:contain;background:var(--bg);width:100%}
+.cert span{display:block;padding:1rem}.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.7rem}
+.tags li{list-style:none;border:1px solid var(--border);background:var(--surface);color:var(--muted);border-radius:.4rem;padding:.35rem .7rem;font-size:.9rem}
+ul.plain{padding-left:1.1rem;color:var(--muted)}footer{border-top:1px solid var(--border);text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.9rem}
+.lb{position:fixed;inset:0;background:rgba(8,12,12,.92);display:none;align-items:center;justify-content:center;padding:1rem;z-index:50}
+.lb.show{display:flex}.lb img{max-height:85vh;max-width:100%}
+.x{position:absolute;top:1rem;right:1rem;width:2.75rem;height:2.75rem;border:1px solid var(--border);border-radius:.6rem;background:var(--surface)}
+@media(min-width:800px){
+ nav.desk{display:flex}.menu{display:none}
+ .split{grid-template-columns:1.4fr .8fr}.grid2{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr 1fr 1fr}
+ .certs{grid-template-columns:1fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">GBS</a>
+    <nav class="desk">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
+      <a href="#sensebridge">SENSEBRIDGE</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a>
+      <a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Open menu">Menu</button>
+  </div>
+  <nav class="mob wrap" id="mob">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a>
+    <a href="#sensebridge">SENSEBRIDGE</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a>
+    <a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="top">
+<section class="hero wrap">
+  <p class="kicker">Computer science undergraduate</p>
+  <h1>Ghofrane Ben Souissi</h1>
+  <p class="lead muted">AI, machine learning, and scientific computing. Building software that describes the world, reads it aloud, and stays usable without sight or hearing.</p>
+  <p class="muted">Medenine, Tunisia · Applying to the CERN Summer Student Programme (non-member state track)</p>
+  <div class="row">
+    <a class="btn gold" href="#sensebridge">University project · SENSEBRIDGE</a>
+    <a class="btn line" href="https://github.com/souissighofrane32-droid" target="_blank" rel="noreferrer">GitHub</a>
+  </div>
+</section>
+<section class="alt" id="about"><div class="wrap split">
+  <div>
+    <h2>Profile</h2>
+    <p class="muted">Second-year computer science student at the Faculty of Sciences of Monastir, focused on models built from scratch, cross-border hackathons, and physics and mathematics outreach. The goal for CERN is to bring software engineering and data analysis into a real scientific computing environment.</p>
+    <ul class="plain">
+      <li>Neural networks, language models, and vision systems written from the ground up.</li>
+      <li>International teams across NASA Space Apps, Arab Space Hackathon, and Shipaton.</li>
+      <li>Assistive systems for people who are blind, low-vision, deaf, or hard of hearing.</li>
+    </ul>
+  </div>
+  <aside class="facts">
+    <p class="kicker">Facts</p>
+    <dl>
+      <dt>University</dt><dd>Faculty of Sciences of Monastir</dd>
+      <dt>Degree</dt><dd>B.Sc. Computer Science, Software Engineering & Information Systems</dd>
+      <dt>Dates</dt><dd>2025 – 2028 (expected)</dd>
+      <dt>Languages</dt><dd>Arabic native · French fluent · English C1 · German A2 · Japanese A1</dd>
+    </dl>
+  </aside>
+</div></section>
+<section id="education"><div class="wrap">
+  <h2>Education</h2>
+  <article class="edu">
+    <h3>B.Sc. Computer Science <span class="meta">2025 – 2028</span></h3>
+    <p class="muted">University of Monastir · Faculty of Sciences of Monastir</p>
+    <p>Cumulative average 12.14 / 20 (Mention Assez Bien). Tunisian scale, pass mark 10/20.</p>
+    <p class="muted">Operating systems, artificial intelligence, graph theory, automata, algorithms, linear algebra, probability and statistics, C/C++ and Python.</p>
+  </article>
+</div></section>
+<section class="alt" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="grid2" style="margin-top:1.25rem">
+    <article class="card"><h3>AI & Machine Learning track</h3><p class="meta">GCI 2026 · current</p><p class="muted">Applied machine learning, statistical modeling, and AI systems in Python with NumPy, Pandas, and scikit-learn.</p></article>
+    <article class="card"><h3>Research methodology trainee</h3><p class="meta">El-Baath Egyptian Program · current</p><p class="muted">Structured training on research methods and how scientific work is conducted.</p></article>
+    <article class="card"><h3>Assistive drone & vision glasses</h3><p class="meta">University engineering · current</p><p class="muted">Drone and mobile navigation for visually impaired users, and AI vision glasses that give visual feedback to deaf and hard-of-hearing users.</p></article>
+    <article class="card"><h3>International hackathons</h3><p class="meta">2026</p><p class="muted">Five-country junior space app (Spain, India, USA, Romania, Tunisia), climate work with teammates in Bahrain, and an adaptive study app at Shipaton.</p></article>
+  </div>
+</div></section>
+<section id="sensebridge"><div class="wrap">
+  <p class="kicker">University project · team</p>
+  <h2>SENSEBRIDGE</h2>
+  <p class="lead muted">An accessibility system that joins a mobile progressive web app, on-device intelligence, and connected devices. The phone is the hub: it captures, processes, then returns information by voice, large text, vibration, or a simulated drone.</p>
+  <p class="muted">Team: Ghofrane Ben Souissi, Hlel Abir, Belkacem Mariem. A working demonstration, progressive, and explicit about its limits.</p>
+  <div class="grid3" style="margin-top:1.25rem">
+    <article class="card"><h3>See and read</h3><p class="muted">Barriers for blind and low-vision people.</p></article>
+    <article class="card"><h3>Hear</h3><p class="muted">Barriers for deaf and hard-of-hearing people.</p></article>
+    <article class="card"><h3>Communicate</h3><p class="muted">One system, restitution adapted to the person.</p></article>
+  </div>
+  <h3 style="margin-top:2rem">What the prototype does</h3>
+  <div class="grid2">
+    <article class="card"><p class="meta">01</p><h3>See</h3><p class="muted">Camera capture, everyday object detection (COCO-SSD), scene description, and printed-text OCR (Tesseract.js) spoken aloud.</p></article>
+    <article class="card"><p class="meta">02</p><h3>Listen</h3><p class="muted">Live speech-to-text in large type, plus experimental visual and haptic alerts for sounds such as a doorbell or alarm.</p></article>
+    <article class="card"><p class="meta">03</p><h3>Reply</h3><p class="muted">Type a reply and have it spoken, or show a response in large text.</p></article>
+    <article class="card"><p class="meta">04</p><h3>Command</h3><p class="muted">Two glove gestures (double shake and wrist flick), haptic confirmation, and a simulated 2D drone.</p></article>
+  </div>
+  <div class="grid2" style="margin-top:1rem">
+    <article class="card"><h3>How it is built</h3><ul class="plain"><li>PWA: capture and restitution stay on the phone.</li><li>TensorFlow.js (COCO-SSD), Tesseract.js OCR, Web Speech API.</li><li>Blur and low-light warnings before a description is trusted.</li><li>Uncertain model output is spoken with “maybe”.</li><li>Camera and microphone never start on their own. The local log can be deleted.</li><li>TalkBack-complete screens. Nothing is color-only or sound-only.</li><li>French and English.</li></ul></article>
+    <article class="card"><h3>Twelve-week plan</h3><ol class="plain"><li>Weeks 1–2 · Scope and requirements EF01–EF10.</li><li>Weeks 1–2 · Architecture, UI, UML.</li><li>Weeks 3–7 · Software and on-device models.</li><li>Weeks 6–8 · ESP32 glove and Bluetooth LE, after a virtual glove.</li><li>Weeks 9–12 · Accessibility tests and the final demo.</li></ol><p class="muted">Software first, hardware second. Glasses stayed a proof of concept. Obstacle mapping was deferred so vision, OCR, and audio could ship.</p></article>
+  </div>
+  <div class="grid3" style="margin-top:1rem">
+    <article class="card"><h3>Vision limit</h3><p class="muted">COCO-SSD covers 80 everyday categories. OCR fails on blur and poor light.</p></article>
+    <article class="card"><h3>Sound alerts</h3><p class="muted">Experimental. False positives were measured in a controlled room, not claimed as certified safety.</p></article>
+    <article class="card"><h3>Glove and drone</h3><p class="muted">Two gestures with haptic confirmation. The drone is an interactive 2D simulation, not flight hardware.</p></article>
+  </div>
+  <p class="muted">SENSEBRIDGE is a complementary aid. It does not replace certified assistive devices.</p>
+</div></section>
+<section class="alt" id="projects"><div class="wrap">
+  <h2>Other engineering work</h2>
+  <p class="muted">Python, TypeScript, Jupyter. Portfolio on GitHub.</p>
+  <div class="grid3">
+    <article class="card"><h3>From-scratch models</h3><p class="meta">GitHub</p><p class="muted">neural-network-from-scratch, making-LLM-from-scratch, a simple chatbot, house-price prediction, and YouTube data visualisation.</p></article>
+    <article class="card"><h3>Environment and tools</h3><p class="meta">GitHub</p><p class="muted">SAYL-Wadi flood forecasting, AutoSort-X waste classifier, EvidenceMap, and CodeSocratic, a TypeScript coding assistant.</p></article>
+    <article class="card"><h3>Hackathon builds</h3><p class="meta">2026</p><p class="muted">VEYRA genomic intelligence (GOMYCODE × NVIDIA), Focus Physiology at Shipaton, a junior NASA Space Apps build, and a climate prototype.</p></article>
+  </div>
+</div></section>
+<section id="leadership"><div class="wrap">
+  <h2>Leadership and competitions</h2>
+  <div class="grid3" style="margin-top:1.25rem">
+    <article class="card"><h3>Physics competition ambassador</h3><p class="meta">Current</p><p class="muted">Promoting youth participation and scientific outreach across student networks.</p></article>
+    <article class="card"><h3>Ambassador applicant, stage 1</h3><p class="meta">IYMC and IAAC</p><p class="muted">International Youth Math Challenge and the International Astronomy and Astrophysics Competition.</p></article>
+    <article class="card"><h3>Olympiads</h3><p class="meta">2026</p><p class="muted">Qualification rounds in mathematics, computer science, physics, and quantum mechanics.</p></article>
+  </div>
+</div></section>
+<section class="alt" id="certificates"><div class="wrap">
+  <h2>Certificates</h2>
+  <p class="muted">NASA training, international competitions, conferences, and short courses. Open any card to read the original.</p>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all">All</button>
+    <button data-f="nasa">NASA</button>
+    <button data-f="competition">Competitions</button>
+    <button data-f="conference">Conferences</button>
+    <button data-f="training">Training</button>
+  </div>
+  <div class="certs" id="certs"></div>
+</div></section>
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="grid2" style="margin-top:1.25rem">
+    <div><p class="kicker">Programming</p><ul class="tags"><li>Python</li><li>TypeScript</li><li>C / C++</li><li>SQL</li><li>Git</li><li>Jupyter</li><li>Linux</li></ul></div>
+    <div><p class="kicker">Machine learning</p><ul class="tags"><li>NumPy</li><li>Pandas</li><li>scikit-learn</li><li>TensorFlow.js</li><li>Neural nets</li><li>OCR</li></ul></div>
+    <div><p class="kicker">Domains</p><ul class="tags"><li>Accessibility</li><li>Operating systems</li><li>Graph theory</li><li>Drones</li><li>Physics</li><li>Quantum mechanics</li></ul></div>
+    <div><p class="kicker">Languages</p><ul class="tags"><li>Arabic</li><li>French</li><li>English C1</li><li>German A2</li><li>Japanese A1</li></ul></div>
+  </div>
+</div></section>
+<section class="alt" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="muted">Open to research collaborations and the CERN summer programme.</p>
+  <div class="grid3">
+    <a class="card" href="mailto:souissighofrane32@gmail.com">souissighofrane32@gmail.com</a>
+    <a class="card" href="tel:+21628133936">+216 28 133 936</a>
+    <a class="card" href="https://github.com/souissighofrane32-droid" target="_blank" rel="noreferrer">github.com/souissighofrane32-droid</a>
+  </div>
+</div></section>
+</main>
+<footer>Ghofrane Ben Souissi · portfolio for the CERN Summer Student Programme</footer>
+<div class="lb" id="lb"><button class="x" id="close" aria-label="Close">Close</button><img id="lbimg" alt="" /></div>
+<script>
+const certs = [
+["nasa","NASA Space Apps Challenge 2026","Galactic Problem Solver · 14–15 Nov 2026","certs/nasa-space-apps.png"],
+["nasa","NASA Open Science 101","Certificate of Achievement · 17 Sep 2026","certs/nasa-open-science.png"],
+["nasa","NASA ARSET · Remote Sensing","Fundamentals of Remote Sensing · 28 Aug 2026","certs/nasa-arset.png"],
+["nasa","Nancy Grace Roman Telescope","Official pixel adoption · ID 00381684","certs/nasa-roman.png"],
+["competition","International Physics Competition","Qualification round · 16 Nov 2026","certs/ipc-physics.png"],
+["competition","International Youth Math Challenge","Qualification round · 11 Oct 2026","certs/iymc.png"],
+["competition","International Computer Science Competition","Qualification round · 20 Jul 2026","certs/icsc.png"],
+["competition","Global Quantum Mechanics Challenge","Qualification round · 20 Jun 2026","certs/quantum.png"],
+["competition","Cloudflight Coding Contest","#42 Classic CCC · 23 Oct 2026","certs/cloudflight.png"],
+["competition","GOMYCODE × NVIDIA Hackathon","VEYRA — Genomic Intelligence · 27 Sep 2026","certs/gomycode.png"],
+["competition","RevenueCat Shipaton 2026","Focus Physiology · participation","certs/shipaton.png"],
+["conference","Conference on Toxics (IOCTO)","3rd international online conference · Sep 2026","certs/toxics.png"],
+["conference","Conference on Veterinary Sciences","2nd international online conference · Sep 2026","certs/veterinary.png"],
+["training","UNICEF Leadership","Planning and decision-making with adolescents · 16 Jul 2026","certs/unicef.png"],
+["training","Cisco Networking Academy","Linux Unhatched · Faculty of Sciences of Monastir","certs/cisco.png"]
+];
+const box = document.getElementById("certs");
+function draw(f){
+  box.innerHTML = "";
+  certs.filter(c => f==="all" || c[0]===f).forEach(c => {
+    const b = document.createElement("button");
+    b.className = "cert"; b.type = "button";
+    b.innerHTML = '<img alt="'+c[1]+'" src="'+c[3]+'"><span><strong>'+c[1]+'</strong><span class="muted">'+c[2]+'</span></span>';
+    b.onclick = () => { document.getElementById("lbimg").src = c[3]; document.getElementById("lbimg").alt = c[1]; document.getElementById("lb").classList.add("show"); };
+    box.appendChild(b);
+  });
+}
+draw("all");
+document.getElementById("filters").onclick = e => {
+  const t = e.target.closest("button"); if(!t) return;
+  document.querySelectorAll("#filters button").forEach(b => b.classList.remove("on"));
+  t.classList.add("on"); draw(t.dataset.f);
+};
+const mob = document.getElementById("mob");
+document.getElementById("menu").onclick = () => { mob.style.display = mob.style.display==="block" ? "none" : "block"; };
+mob.onclick = () => { mob.style.display = "none"; };
+document.getElementById("close").onclick = () => document.getElementById("lb").classList.remove("show");
+document.getElementById("lb").onclick = e => { if(e.target.id==="lb") e.currentTarget.classList.remove("show"); };
+</script>
+</body>
+</html>
